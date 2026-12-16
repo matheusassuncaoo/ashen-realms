@@ -1,0 +1,10 @@
+# Arte, UI e áudio
+Fantasia medieval autoral: cartografia de pergaminho, montanhas e árvores desenhadas, fortalezas pequenas, brasões, paleta dessaturada. Carmesim Sunka como assinatura, não como cor obrigatória do jogador. UI com hierarquia clara, poucos ornamentos, contraste e símbolos além da cor. Usar /pxl conforme skill real encontrada no ambiente; validar estilo, resolução e exportação antes de gerar lote. Primitivas temporárias são aceitáveis em Genesis.
+
+## Tipografia
+Cinzel para logotipo, títulos e cabeçalhos: https://fonts.google.com/specimen/Cinzel . Alegreya para narrativa e corpo: https://fonts.google.com/specimen/Alegreya . Usar arquivos estáticos TTF quando disponíveis, verificar acentos pt-BR e legibilidade de números; fallback padrão durante protótipo. Verificar OFL individual e preservar copyright/OFL.txt junto aos arquivos. Não incluir fontes neste pacote. Referência: https://openfontlicense.org/ofl-faq/ .
+
+## Áudio
+Pesquisar em https://opengameart.org/ : ambient medieval fantasy, orchestral exploration, tavern, dark dungeon, battle, victory. Priorizar CC0; aceitar CC BY após conferir autoria, atribuição e compatibilidade com distribuição/DRM. Não aceitar NC, ND, licença incerta ou copyleft sem revisão explícita. Gratuito não significa sem obrigações. FAQ: https://opengameart.org/content/faq ; CC BY: https://creativecommons.org/licenses/by/4.0/ . Não baixar trilhas de jogos comerciais. Nenhuma faixa específica foi aprovada ainda.
+
+AudioManager: música em streaming OGG, efeitos curtos estáticos, volumes master/music/sfx, crossfade, fallback silencioso, transições por estado (menu, exploração, tensão, batalha, fim). Não bloquear simulação por áudio. Registrar cada asset em ASSET_MANIFEST.csv com título, autor, URL, licença, URL da licença, alterações, arquivo e status. Gerar créditos a partir do manifesto e incluir licenças no build. Assets sem aprovação ficam fora do release.

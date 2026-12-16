@@ -1,0 +1,2 @@
+# Registro de decisões
+Propostas iniciais: monólito modular, domínio Lua puro, tick fixo, PC offline, título provisório, uma fatia vertical antes dos motores avançados. Validar com responsável. Pendências: disponibilidade do nome, versão LÖVE, skill /pxl real, licença do código, distribuição, equilíbrio, fontes e faixas específicas. Registre ADRs com contexto, alternativas, decisão, consequências e status.
